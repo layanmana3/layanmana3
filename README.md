@@ -5,6 +5,16 @@ I build **backend services** and **data analysis tools**. I’m especially inter
 🎓 **Ben-Gurion University of the Negev**  
 M.Sc. student in Information Systems Engineering, specializing in AI · B.Sc. in Software Engineering
 
+[![Python](https://img.shields.io/badge/Python-242442?logo=python&logoColor=93efdb)](https://github.com/layanmana3/layanmana3/blob/main/TestPilot/app.py) [![React](https://img.shields.io/badge/React-242442?logo=react)](https://github.com/layanmana3/layanmana3/blob/main/TestPilot/dashboard.jsx) [![FastAPI](https://img.shields.io/badge/FastAPI-242442?logo=fastapi)](https://github.com/layanmana3/layanmana3/blob/main/TestPilot/app.py) [![pytest](https://img.shields.io/badge/pytest-242442?logo=pytest)](https://github.com/layanmana3/layanmana3/blob/main/TestPilot/test_app.py) [![Java](https://img.shields.io/badge/Java-242442?logo=openjdk)](https://github.com/layanmana3/stomp-client-server)
+
+## Featured project · [TestPilot](https://github.com/layanmana3/layanmana3/tree/main/TestPilot)
+
+**Can an API return a successful response and still be wrong?** The sample endpoint accepts 51 books when its contract allows 50. TestPilot generates boundary cases from OpenAPI JSON and compares expected responses with a local simulator.
+
+[View the implementation](https://github.com/layanmana3/layanmana3/blob/main/TestPilot/app.py) · [Run the tests](https://github.com/layanmana3/layanmana3/blob/main/TestPilot/test_app.py) · [Download the interactive portfolio](https://raw.githubusercontent.com/layanmana3/layanmana3/main/portfolio/index.html) *(save as HTML and open locally)*
+
+[![TestPilot dashboard with three passing cases and one deliberate failure](https://raw.githubusercontent.com/layanmana3/layanmana3/main/TestPilot/demo.png)](https://github.com/layanmana3/layanmana3/tree/main/TestPilot)
+
 ## Selected work
 
 ### [Marketplace](https://github.com/AmeenKassem/WorkShop) · Java · Spring Boot · Vaadin

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Layan Manaa · Software Engineer</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101126;color:#faf8ff;font:17px/1.6 system-ui}main{width:min(1120px,90%);margin:auto}nav,footer,.row{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap}nav,footer{padding:25px 0}nav{border-bottom:1px solid #353351}a{color:#93f1da;text-decoration:none}a:hover{text-decoration:underline}header{padding:85px 0;position:relative;isolation:isolate;overflow:hidden}svg{position:absolute;right:0;top:5%;width:43%;height:90%;z-index:-1}h1,h2,h3{line-height:1.05;letter-spacing:-.045em;margin:20px 0}h1{font-size:clamp(52px,8vw,104px)}h2{font-size:clamp(34px,4vw,54px)}h3{font-size:27px}p{color:#c0c0da;max-width:580px}header p{max-width:53%}small,b{color:#c4adff;letter-spacing:.12em;font-size:13px}button,.cta{display:inline-block;background:#92efd9;border-radius:30px;padding:12px 21px;color:#11132d;font:600 15px system-ui;cursor:pointer;border:0}.grid,section{display:grid;grid-template-columns:1fr 1fr;gap:18px}article,section{border:1px solid #393957;border-radius:24px;background:#1a1b36;padding:clamp(20px,3vw,38px)}section{background:linear-gradient(120deg,#29234a,#181933);margin-bottom:50px;align-items:center}aside{padding:20px;background:#101126;border-radius:14px}input{accent-color:#88e9d4;width:100%;margin:23px 0}output{display:block;font-size:16px;min-height:58px;color:#92efd9}code{color:#ffd5ec}footer{margin-top:45px;border-top:1px solid #393957}article a{display:inline-block;margin-right:14px} @media(max-width:760px){.grid,section{grid-template-columns:1fr}header{padding:42px 0}header p{max-width:100%}svg{opacity:.22;width:75%;right:-14%}nav{font-size:14px}small{font-size:11px}}@media(prefers-reduced-motion:no-preference){svg{animation:spin 55s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}}
+</style>
+<main><nav><strong>LM <span style="color:#92efd9">✦</span></strong><div><a href="#work">Projects</a>　<a href="https://github.com/layanmana3">GitHub ↗</a></div></nav>
+<header><svg viewBox="-200 -200 400 400" aria-hidden="true"><defs><linearGradient id="g"><stop stop-color="#81efd7"/><stop offset=".5" stop-color="#ae93ff"/><stop offset="1" stop-color="#ffb5d6"/></linearGradient></defs><g id="orbit" fill="none" stroke="url(#g)"></g></svg>
+<small>SOFTWARE ENGINEER　 /　 BGU</small><h1>Layan Manaa</h1>
+<p>I build backend services and test how they behave at the edges. I’m studying for an M.Sc. in Information Systems Engineering with a focus on AI at Ben-Gurion University.</p>
+<a class="cta" href="#demo">Try a boundary test ↓</a></header>
+<section id="demo"><div><small>INTERACTIVE DEMO　 /　 TESTPILOT</small><h2>One book too many.</h2><p>The contract allows 1–50 books per request. The simulator has a bug. Move the slider to find the first value it accepts by mistake.</p><button id="bug">Show the failing case</button></div>
+<aside><div class="row"><b>GET</b><code id="path"></code></div><input id="limit" aria-label="Number of books" type="range" min="0" max="52" value="50">
+<output aria-live="polite" id="result"></output><small>LOCAL SIMULATION · NO NETWORK CALLS</small></aside></section>
+<h2 id="work">Selected work</h2><div class="grid">
+<article><small>JAVA · SPRING BOOT · VAADIN</small><h3>Marketplace</h3><p>I worked on the purchase history view across the order service, controllers and interface of a team-built marketplace.</p><a href="https://github.com/AmeenKassem/WorkShop/commit/4bbc224c49fa3088f4eae069e18e8f091bdc66f9">Review my changes ↗</a></article>
+<article><small>PYTHON · SPACY · PANDAS</small><h3>340,055 campaigns</h3><p>How did pitches on Kickstarter and Indiegogo change from 2014 to 2025? The analysis found fewer superlatives from 2021 onward.</p><a href="https://github.com/layanmana3/crowdfunding_pitch_analysis">Explore the study ↗</a></article>
+<article><small>PYTHON · STREAMLIT · PYTEST</small><h3>AI Investment Advisor</h3><p>I connected correlation analysis to the trend score. The test suite checks that future market data cannot alter earlier indicators.</p><a href="https://github.com/layanmana3/Ai-Investment-Advisor/commit/655129efe69cd077e9a24beb56ed3efce8395fd9">Scoring change ↗</a><a href="https://github.com/layanmana3/Ai-Investment-Advisor/tree/main/tests">Tests ↗</a></article>
+<article><small>JAVA · C++ · TCP</small><h3>STOMP messaging</h3><p>A multithreaded client and two server designs for broadcasting game events. Compare the reactor with a thread per client.</p><a href="https://github.com/layanmana3/stomp-client-server">Read the code ↗</a></article></div>
+<footer>Layan Manaa <a href="https://github.com/layanmana3">More work on GitHub ↗</a></footer></main>
+<script>
+const el=id=>document.getElementById(id)
+for(let i=0;i<32;i++)el('orbit').insertAdjacentHTML('beforeend','<ellipse rx="174" ry="79" transform="rotate('+i*5.625+')"/>')
+function update(){
+ const n=+el('limit').value,expected=n>=1&&n<=50?200:422,actual=n>=1&&n<=51?200:422
+ el('path').textContent='/books?limit='+n
+ el('result').textContent=(expected===actual?'PASS':'FAIL')+' · Expected '+expected+' / Received '+actual
+ el('result').style.color=expected===actual?'#92efd9':'#ffa7b7'
+}
+el('limit').oninput=update
+el('bug').onclick=()=>{el('limit').value=51;update()}
+update()
+</script></html>

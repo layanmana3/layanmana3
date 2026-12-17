@@ -1,0 +1,16 @@
+name: Boundary tests
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "Running TestPilot"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: cd TestPilot && pip install -r requirements.txt
+      - run: cd TestPilot && python -m pytest --cov=app --cov-fail-under=85
+      - run: cd TestPilot && docker build -t testpilot .

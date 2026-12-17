@@ -1,0 +1,1 @@
+{"openapi":"3.0.3","info":{"title":"Books","version":"1"},"paths":{"/books":{"get":{"parameters":[{"in":"query","name":"limit","schema":{"type":"integer","minimum":1,"maximum":50}}],"responses":{"200":{"description":"Book list"},"422":{"description":"Outside bounds"}}}}}}
