@@ -1,20 +1,33 @@
-# Layan Manaa
+<img src="https://raw.githubusercontent.com/layanmana3/layanmana3/main/assets/layan-header.svg" width="100%" alt="Layan Manaa — Software Engineer">
 
-**Software engineer · M.Sc. student in Information Systems Engineering, AI specialization · Ben-Gurion University of the Negev**
+I build **backend services** and **data analysis tools**. I’m especially interested in how to test the logic behind what users see, from a customer’s order history to a score on a financial dashboard.
 
-I build backend services and data analysis tools. I’m especially interested in how automated tests can catch mistakes in the way software handles data.
+🎓 **Ben-Gurion University of the Negev**  
+M.Sc. student in Information Systems Engineering, specializing in AI · B.Sc. in Software Engineering
 
 ## Selected work
 
-### [Marketplace](https://github.com/AmeenKassem/WorkShop) · Java, Spring Boot, Vaadin
-On a team building an e-commerce platform, I worked on purchase history across the service, controller and UI layers. [See my purchase history changes](https://github.com/AmeenKassem/WorkShop/commit/4bbc224c49fa3088f4eae069e18e8f091bdc66f9).
+### [Marketplace](https://github.com/AmeenKassem/WorkShop) · Java · Spring Boot · Vaadin
 
-### [Crowdfunding pitch analysis](https://github.com/layanmana3/crowdfunding_pitch_analysis) · Python, pandas, spaCy
-How did the language of crowdfunding change between 2014 and 2025? This study compares 340,055 Kickstarter and Indiegogo campaigns and examines how wording relates to funding outcomes. [Read the paper](https://github.com/layanmana3/crowdfunding_pitch_analysis/blob/main/Crowdfunding_Pitch_Paper.pdf) or [explore the analysis](https://github.com/layanmana3/crowdfunding_pitch_analysis/blob/main/Crowdfunding_Pitch_Analysis.ipynb).
+How does a purchase become a record in an admin dashboard? On this team project, I worked across the order service, controllers and interface to fix the purchase history view.
 
-### [AI Investment Advisor](https://github.com/layanmana3/Ai-Investment-Advisor) · Python, Streamlit, pytest
-I integrated an existing correlation module into the trend score and improved the app’s dark mode. [Review the scoring change](https://github.com/layanmana3/Ai-Investment-Advisor/commit/655129efe69cd077e9a24beb56ed3efce8395fd9) or [browse the test suite](https://github.com/layanmana3/Ai-Investment-Advisor/tree/main/tests).
+[Explore my changes →](https://github.com/AmeenKassem/WorkShop/commit/4bbc224c49fa3088f4eae069e18e8f091bdc66f9)
+
+### [Crowdfunding pitch analysis](https://github.com/layanmana3/crowdfunding_pitch_analysis) · Python · pandas · spaCy
+
+What changed in the way people pitched their ideas between 2014 and 2025? Our analysis of **340,055 campaigns** on Kickstarter and Indiegogo found that pitches used fewer superlatives starting in 2021.
+
+[Read the paper →](https://github.com/layanmana3/crowdfunding_pitch_analysis/blob/main/Crowdfunding_Pitch_Paper.pdf)　 [Open the notebook →](https://github.com/layanmana3/crowdfunding_pitch_analysis/blob/main/Crowdfunding_Pitch_Analysis.ipynb)
+
+### [AI Investment Advisor](https://github.com/layanmana3/Ai-Investment-Advisor) · Python · Streamlit · pytest
+
+I connected the correlation module to the trend score and improved dark mode. One test worth exploring checks that adding future market data leaves earlier indicator values unchanged.
+
+[Review my scoring change →](https://github.com/layanmana3/Ai-Investment-Advisor/commit/655129efe69cd077e9a24beb56ed3efce8395fd9)　 [Explore the tests →](https://github.com/layanmana3/Ai-Investment-Advisor/tree/main/tests)
 
 ## Systems programming
 
-[STOMP messaging](https://github.com/layanmana3/stomp-client-server) pairs a Java server with a multithreaded C++ client. [Linux systems labs](https://github.com/layanmana3/ESPLAB) cover processes, signals and ELF files in C and x86 assembly.
+| Project | Engineering focus |
+| --- | --- |
+| [STOMP messaging](https://github.com/layanmana3/stomp-client-server) | Two Java server models, thread per client and reactor, paired with a multithreaded C++ client |
+| [Linux systems labs](https://github.com/layanmana3/ESPLAB) | Processes, signals and ELF files in C and x86 assembly |
